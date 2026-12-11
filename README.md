@@ -1,16 +1,21 @@
-## Hi there 👋
+# Edmilson Terres
 
-<!--
-**ed10984/ed10984** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Healthcare data engineer with a clinical and public health background:
+30+ years as a dentist, 14 years in Brazil's public health system (SUS),
+including 3 years as oral health manager in Gaspar, SC.
+Currently completing an MBA in Data Engineering and AI (expected April 2027).
 
-Here are some ideas to get you started:
+## What I build
+Tested, versioned data pipelines for health data, with privacy and clinical data quality built in.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** Python · SQL · dbt Core · DuckDB · Parquet · Databricks · AWS · pytest · CI/CD
+
+## Featured project
+**[ehds-omop-clinical-pipeline](https://github.com/ed10984/ehds-omop-clinical-pipeline)**
+Synthea EHR → OMOP CDM v5.4 → Real-World Evidence cohort, with GDPR-style pseudonymization,
+an auditable quarantine pattern for bad clinical records, and a Streamlit dashboard.
+
+## Looking for
+Remote or international roles in healthcare data, HealthTech and pharma.
+
+📫 edmilsonterres@gmail.com · [LinkedIn](https://www.linkedin.com/in/edmilson-terres/)
